@@ -1,60 +1,25 @@
-# ORGZZ Residency 🏨
+# ORGZZZ Residency 🏨
 
-A simple and responsive hotel website developed using HTML and CSS. ORGZZ Residency provides visitors with information about hotel rooms, facilities, and reservation services.
+A simple and responsive hotel website developed using HTML and CSS.
 
-## ✨ Features
+## Features
+- Login and Registration
+- Home Page
+- Room Details
+- Hotel Facilities
+- Booking Form
+- Booking Confirmation
 
-- **Login Page** – User login interface.
-- **Registration Page** – New user registration form.
-- **Home Page** – Introduction to ORGZZ Residency.
-- **Rooms Section** – Displays available room options.
-- **Facilities Section** – Information about hotel facilities.
-- **Booking Page** – Reservation form for guests.
-- **Confirmation Page** – Displays booking confirmation.
-
-## 🛠️ Technologies Used
-
+## Technologies Used
 - HTML5
 - CSS3
 
-## 📁 Project Structure
-
-```text
-ORGZZ-Residency/
-│
-├── login.html
-├── signup.html
-├── home.html
-├── booking.html
-├── confirmation.html
-├── facilities.html
-├── swimming.html
-├── dining.html
-├── wifi.html
-├── services.html
-├── style.css
-└── README.md
-```
-
-## 🚀 How to Run
-
-1. Download or clone this repository.
-2. Open the project folder in VS Code.
+## How to Run
+1. Clone or download the repository.
+2. Open the project in VS Code.
 3. Open `login.html` in your browser.
-4. Explore the website and its features.
 
-## 🎨 Design
-
-- Professional hotel-themed design.
-- Green and gold color combination.
-- Glass-effect login and registration cards.
-- Interactive buttons and hover effects.
-- Responsive layouts for different screen sizes.
-
-## 👨‍💻 Developer
-
-Developed as a beginner-friendly web development project to practice HTML and CSS.
-
----
+## Developer
+Developed as a beginner-friendly web development project.
 
 **ORGZZ Residency – Experience Comfort. Experience Luxury.**
